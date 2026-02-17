@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.py.bak
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+.idea/
+
+# Logs
+*.log
+generation_log.txt
+error_log.txt
+
+# Database
+*.bak
+*.mdf
+*.ldf
+
+# Output files
+*.xlsx
+query_results_*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
